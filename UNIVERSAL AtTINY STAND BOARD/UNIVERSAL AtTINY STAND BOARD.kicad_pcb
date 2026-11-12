@@ -107,7 +107,7 @@
 		)
 		(property "Value" "AMS1117-3.3"
 			(at -0.5 4.5 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "45ab3027-b73e-4508-a2a1-6754eb65876e")
 			(effects
 				(font
