@@ -5315,7 +5315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P2.50mm"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 195.2752 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5466,7 +5466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b0dd3c53-ae36-408f-a0a0-ef7c574c1b22")
+		(uuid "b0dd3c53-ae36-408f-a0a0-ef7c574c1b23")
 		(property "Reference" "SW1"
 			(at 119.38 27.94 0)
 			(show_name no)
@@ -5521,22 +5521,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "2b8c228e-e581-450d-9a3b-b6668960de3b")
+			(uuid "2b8c228e-e581-450d-9a3b-b6668960de3c")
 		)
 		(pin "6"
-			(uuid "7ceee88c-1541-49f9-a6fd-0db65b5f548f")
+			(uuid "7ceee88c-1541-49f9-a6fd-0db65b5f5490")
 		)
 		(pin "4"
-			(uuid "9953a78e-7ac6-4a31-81a1-f075565988ce")
+			(uuid "9953a78e-7ac6-4a31-81a1-f075565988cf")
 		)
 		(pin "5"
-			(uuid "c7099f13-61d4-4010-9d5c-d5bdec0bd325")
+			(uuid "c7099f13-61d4-4010-9d5c-d5bdec0bd326")
 		)
 		(pin "1"
-			(uuid "1fc91190-2a2f-4112-9af2-ef3e8ddf9633")
+			(uuid "1fc91190-2a2f-4112-9af2-ef3e8ddf9634")
 		)
 		(pin "2"
-			(uuid "8c7f8663-9234-4217-b66d-a46784e3f025")
+			(uuid "8c7f8663-9234-4217-b66d-a46784e3f026")
 		)
 		(instances
 			(project "UNIVERSAL AtTINY STAND BOARD"
