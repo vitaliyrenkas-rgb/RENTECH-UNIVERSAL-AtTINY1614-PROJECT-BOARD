@@ -13,7 +13,7 @@
 
 **One board. Three regulator options. Your next embedded project.**
 
-[PCBWay project](https://www.pcbway.com/project/shareproject/%5BUKRAINE%5D_RENTECH_Universal_ATtiny_SOC_14_Development_Board_42c4ef62.html) · [Hardware files](#hardware-files) · [Assembly guide](#assembly-guide) · [License](#license)
+[PCBWay project](https://www.pcbway.com/project/shareproject/%5BUKRAINE%5D_RENTECH_Universal_ATtiny_SOC_14_Development_Board_42c4ef62.html) · [Hardware files](#hardware-files) · [Assembly guide](#assembly-guide) · [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 </div>
 
