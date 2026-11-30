@@ -109,8 +109,17 @@ The photographs and color-coded assembly guide show **v1.0 REV-A**. Always use t
 The KiCad project includes the schematic, PCB layout, manufacturing outputs and a custom mechanical-switch footprint. Use the source files for modifications and the fabrication outputs for PCB manufacturing.
 
 ## License
+## License
 
-The repository currently includes the [GNU General Public License v3.0](LICENSE). See the license file for applicable terms. For commercial licensing or partnership inquiries, contact the project author; this notice does not restrict rights already granted under the repository license.
+Copyright © 2026 Vitaliy Renkas / RENTECH.
+
+The original hardware design and documentation are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Commercial use of the licensed design requires separate permission from the copyright holder.
+
+For commercial licensing and partnership inquiries, please contact RENTECH.
+
+**Free for makers. Licensed for business.**
 
 ---
 
