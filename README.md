@@ -36,6 +36,9 @@
 
 Enjoy!
 
+**Note: You can support and vote for us on the PCBWay page:**
+[UKRAINE RENTECH UNIVERSAL ATTINY SOIC-14 DEV BOARD](https://www.pcbway.com/project/shareproject/[UKRAINE]_RENTECH_Universal_ATtiny_SOC_14_Development_Board_42c4ef62.html)
+
 The RENTECH Universal ATtiny Dev Board — affectionately known as **Malyuk (Малюк)** — is a compact, reusable hardware platform for prototyping and developing embedded systems around Microchip's modern ATtiny microcontrollers.
 
 It was designed to eliminate the need to build a new controller PCB for every experiment. Select the MCU, choose the appropriate power supply configuration, populate only the necessary components, and connect your peripherals.
