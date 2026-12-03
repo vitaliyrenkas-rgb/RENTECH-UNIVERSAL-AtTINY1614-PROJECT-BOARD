@@ -111,7 +111,7 @@ The photographs and color-coded assembly guide show **v1.0 REV-A**. Always use t
 
 The KiCad project includes the schematic, PCB layout, manufacturing outputs and a custom mechanical-switch footprint. Use the source files for modifications and the fabrication outputs for PCB manufacturing.
 
-## License
+
 ## License
 
 Copyright © 2026 Vitaliy Renkas / RENTECH.
