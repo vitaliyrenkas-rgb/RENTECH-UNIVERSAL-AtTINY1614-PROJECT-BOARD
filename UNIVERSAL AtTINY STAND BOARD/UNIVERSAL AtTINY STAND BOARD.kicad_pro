@@ -553,7 +553,7 @@
       "netlist": "",
       "plot": "Fabrication Output/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "UNIVERSAL AtTINY STAND BOARD.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
